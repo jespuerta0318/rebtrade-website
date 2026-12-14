@@ -1,0 +1,376 @@
+body, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Basic styling */
+body {
+    font-family:system-ui, 'Segoe UI','Open Sans', 'Helvetica Neue', sans-serif;
+    color: #fff;
+    background-color: #f2f2f2;
+}
+.about {
+    margin-top: 0%;
+    background: url('arc2.png') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+    z-index: 1; /* Ensure the content appears above the background */
+    padding-bottom: 10px; /* Adds space between content and the zigzag border */
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent overlay to ensure text readability */
+    z-index: -1; /* Position overlay behind the content */
+
+}
+
+
+@keyframes CSSscrollRevealSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.who {
+    height: 125px;
+    font-weight: bold;
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    /* text-shadow: 1px 1px 0px rgba(121, 120, 118, 0.6); */
+    position: relative;
+    /* background-size: 40px 40px;
+    background-color: rgb(106, 5, 5); */
+    /* opacity: 0.8;
+    background-image:  repeating-linear-gradient(45deg, #000000 25%, transparent 25%, transparent 75%, #000000 75%, #000000), 
+    repeating-linear-gradient(45deg, #000000 25%, #ab0808 25%, #ab0808 75%, #000000 75%, #000000); */
+    background-position: 0 0, 4px 4px;
+    background-size: 8px 8px;
+    opacity: 0; /* Start hidden */
+    transform: translateX(-100%); /* Start off-screen */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 5px;
+}
+
+.who.reveal {
+    opacity: 1;
+    transform: translateX(0); /* Slide into place */
+}
+
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .who {
+        font-size: 50px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 992px) {
+    .who {
+        font-size: 40px;
+        height: 85px;
+    }
+}
+
+@media (max-width: 768px) {
+    .who {
+        font-size: 30px;
+        height: 70px;
+    }
+}
+
+@media (max-width: 576px) {
+    .who {
+        font-size: 25px;
+        height: 60px;
+    }
+}
+
+
+.who h1 {
+    position: relative;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center; /* Center the sections within the row */
+    align-items: flex-start; /* Align items at the start of the flex container */
+    flex-wrap: nowrap; /* Prevent items from wrapping to the next line */
+    margin: 20px auto; /* Center the row within its container */
+    max-width: 2000px; /* Set the maximum width of the row */
+    gap: 0; /* Remove any gap between the flex items */
+}
+
+.row > div {
+    flex: 1;
+    margin: 0 10px; /* Add horizontal margin between sections */
+    padding: 0; /* Remove padding around each item */
+    max-width: 50%; /* Ensure each item takes up half of the row's width */
+    box-sizing: border-box; /* Include padding in the element's width */
+}
+
+.we video {
+    width: 95%; /* Make the image responsive to its container */
+    height: auto; /* Maintain aspect ratio */
+    display: block; /* Remove any bottom space below the image */
+    border-color: rgb(133, 3, 3);
+    border-style: inset;
+    border-width: 1px;
+    border-radius: 5px;
+    margin-top: 6%;
+}
+
+.history, .mission {
+    text-align: center; /* Center text inside each section */
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        max-width: 100%; /* Ensure the row takes full width on smaller screens */
+    }
+
+    .row > div {
+        max-width: 100%; /* Ensure each section takes full width on smaller screens */
+        padding: 10px 0; /* Add padding for spacing on smaller screens */
+    }
+}
+
+.history,
+.mission {
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes CSSscrollRevealSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.mission h1, .history h1, .vision h1  {
+    font-size: 5em;
+    margin-bottom: 10px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    opacity: 0; /* Start hidden */
+    transform: translateX(-100%); /* Start off-screen */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+}
+.gallery h2{
+    margin-bottom: 10px;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-weight: bold;
+    opacity: 0; /* Start hidden */
+    transform: translateX(-100%); /* Start off-screen */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+}
+.mission h1.reveal, .history h1.reveal, .vision h1.reveal, .gallery h2.reveal {
+    opacity: 1;
+    transform: translateX(0); /* Slide into place */
+}
+
+.history p,
+.mission p, .vision p {
+    margin: 10px 0; /* Adjust spacing between paragraphs */
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    opacity: 0; /* Start hidden */
+    transform: translateX(-100%); /* Start off-screen */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+}
+.mission p.reveal, .history p.reveal, .vision p.reveal {
+    opacity: 1;
+    transform: translateX(0); /* Slide into place */
+}
+
+.arrow-down-line {
+    position: relative;
+    width: 0;
+    height: 50px; /* Adjust the height of the line */
+    border-left: 2px solid rgb(142, 9, 9);/* Line color and thickness */
+    margin: 20px auto; /* Centers the line and adds space */
+    animation: CSSscrollReveal 1 ease-in forwards;
+    animation-timeline: view();
+    animation-range: entry 50% cover 50%;
+}
+
+/* .arrow-down-line::after { 
+    content: '';
+    position: absolute;
+    left: -5px; 
+    top: 100%; 
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent; 
+    border-right: 5px solid transparent; 
+    border-top: 10px solid rgb(142, 9, 9); 
+} This is for the arrow down*/ 
+
+/* Container for aligning galleries horizontally */
+.about-gallery-container {
+    display: flex;
+    justify-content: center; /* Space out the galleries */
+    align-items: flex-start; /* Align items at the top */
+    flex-wrap: nowrap; /* Prevent wrapping */
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+    gap: -100px; /* Space between the galleries */
+    padding: 20px; /* Padding around the container */
+    max-width: 1500px;
+    /* background-color: #ab0808;
+    opacity: 0.8;
+    background-image:  repeating-linear-gradient(45deg, #000000 25%, transparent 25%, transparent 75%, #000000 75%, #000000), repeating-linear-gradient(45deg, #000000 25%, #ab0808 25%, #ab0808 75%, #000000 75%, #000000);
+    background-position: 0 0, 4px 4px;
+    background-size: 8px 8px; */
+    margin: 0 auto;
+}
+
+/* Gallery styles */
+.gallery {
+    flex: 1; /* Allow galleries to grow equally */
+    max-width: 35%; /* Reduce width to bring galleries closer together */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    text-align: center; /* Center text and dots within the gallery */
+    margin: 0 auto; /* Remove auto margin */
+    padding: 10px; /* Remove padding */
+    
+}
+.gallery img{
+    border-style: inset ;
+    border-color: #ab0808;
+    border-width: 2px;
+}
+.gallery h2{
+    color: white;
+}
+
+/* Slides container */
+.slides {
+    position: relative;
+    width: 100%;
+}
+
+/* Slide styles */
+.slide {
+    display: none; /* Hide all slides by default */
+    width: 100%; /* Full width of the gallery */
+    height: 200px; /* Reduced height for responsiveness */
+    object-fit: cover; /* Ensure images cover the area without distortion */
+}
+
+/* Dot styles */
+.dot {
+    height: 10px; /* Smaller dots */
+    width: 10px; /* Smaller dots */
+    margin: 0 4px; /* Reduce space between dots */
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.6s ease;
+}
+
+/* Active dot styles */
+.dot.active {
+    background-color: #717171;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .gallery-container {
+        flex-direction: column; /* Stack galleries vertically on smaller screens */
+    }
+
+    .gallery {
+        max-width: 100%; /* Full width for each gallery on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        max-width: 100%; /* Full width for each gallery on very small screens */
+        margin: 0 auto; /* Center galleries on very small screens */
+    }
+
+    .slide {
+        height: 150px; /* Further reduced height for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .slide {
+        height: 100px; /* Further reduced height for very small screens */
+    }
+
+    .dot {
+        height: 8px; /* Smaller dots */
+        width: 8px; /* Smaller dots */
+    }
+}
+
+.history h1, .mission h1 {
+    display: flex;
+    align-items: center;
+    font-size: 24px; /* Adjust the size as needed */
+    margin-bottom: 1rem;
+}
+
+.history h1::before, .mission h1::before, 
+.history h1::after, .mission h1::after {
+    content: '';
+    flex-grow: 1;
+    height: 2px; /* Thickness of the line */
+    background-color: rgb(106, 5, 5); /* Same color as the icon */
+}
+
+.history h1::before, .mission h1::before {
+    margin-right: 10px; /* Space between line and icon */
+}
+
+.history h1::after, .mission h1::after {
+    margin-left: 10px; /* Space between line and text */
+}
+
+.history h1 i, .mission h1 i {
+    margin-right: 10px; /* Space between icon and text */
+}
+
+.horizontal-text {
+    display: flex;
+    justify-content: flex-start; /* Aligns items to the start (left) */
+    gap: 20px; /* Adjust the gap to control spacing between the words */
+    margin-bottom: 0; /* Remove margin at the bottom */
+}
+
+.horizontal-text p {
+    margin: 0; /* Ensure there's no margin on individual paragraphs */
+}
+
+.hero-content p:first-of-type {
+    margin-top: 0; /* Remove margin at the top of the first paragraph below the .horizontal-text */
+}
+

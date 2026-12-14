@@ -1,0 +1,373 @@
+.footer {
+    background-color: #490a0a; /* Navy blue color */
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+.footer-top {
+    position: relative;
+    height: 500px; /* Set height to 500px */
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+    display: flex; /* Flexbox for centering content */
+    flex-direction: column;
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+    margin-top: 50px;
+    z-index: 1; /* Ensure content is above the background */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.footer-title {
+    margin-bottom: 20px;
+    font-size: 2.5rem; /* Increase font size for the title */
+    z-index: 1; /* Keep title above background */
+}
+
+.contact-container {
+    z-index: 1; /* Keep button above background */
+}
+
+/* Background Slideshow Effect */
+.footer-top::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -1; /* Place behind the content */
+    opacity: 0; /* Initially hide the background */
+    transition: opacity 3s ease-in-out; /* Smooth transition for opacity */
+}
+
+/* Keyframes for Fading Effect */
+@keyframes backgroundFade {
+    0% { opacity: 1; background-image: url('REB.png'); }
+    33% { opacity: 0; background-image: url('REB.png'); }
+    50% { opacity: 1; background-image: url('REB2.jpg'); }
+    83% { opacity: 0; background-image: url('REB2.jpg'); }
+    100% { opacity: 1; background-image: url('REB3.jpg'); }
+}
+
+.footer-top::before {
+    animation: backgroundFade 15s infinite;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow-y: auto; /* Allows scrolling */
+}
+
+.modal-content {
+    background-color: white;
+    margin: 5% auto;
+    padding: 0;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 800px;
+    text-align: left;
+    position: relative;
+    max-height: 100vh; /* Restrict height to viewport height */
+    overflow-y: auto; /* Enable vertical scrolling within modal */
+    display: flex;
+    flex-direction: column;
+    margin-top: 7%;
+}
+
+.modal-body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    position: relative;
+    flex: 1;
+}
+
+.contact-form-section, .contact-info-section {
+    padding: 20px;
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.contact-form-section {
+    background-color: white;
+}
+
+.contact-info-section {
+    background-color: #4b0606;
+    color: white;
+}
+.contact-info-section p{
+    text-align: center;
+}
+.contact-info-section h3, .contact-form-section h3 {
+    margin-bottom: 15px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.contact-info-section .info-item {
+    margin-bottom: 20px;
+}
+
+.contact-info-section h4 {
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.contact-info-section p, .contact-info-section a {
+    color: white;
+    margin: 0;
+    text-decoration: none;
+}
+
+.modal-content input, .modal-content textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.modal-content button {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Close button styles */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #490a0a;
+    z-index: 20; /* Ensure the close button is on top */
+}
+
+/* Line separator */
+.modal-body::before {
+    content: "";
+    width: 1px;
+    background-color: #ddd;
+    height: 100%;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    z-index: 5;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .modal-body {
+        flex-direction: column;
+    }
+    .contact-form-section, .contact-info-section {
+        width: 100%;
+    }
+    .modal-body::before {
+        display: none;
+    }
+    .modal-content {
+        margin: 10% auto;
+        padding: 20px;
+    }
+}
+
+/* Button Styles */
+.contact-button {
+    border: none;
+  font-family: 'Lato';
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+  padding: 25px 80px;
+  display: inline-block;
+  margin: 15px 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  outline: none;
+  position: relative;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+.contact-button:after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  
+  /* Pseudo elements for icons */
+  .contact-button:before {
+    font-family: 'FontAwesome';
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+  }
+  .contact-button {
+    background: #6d0e04;
+    color: #fff;
+  }
+  
+  .contact-button:hover {
+    background: #c0392b;
+  }
+  
+  .contact-button:active {
+    background: #c0392b;
+    top: 2px;
+  }
+  
+  .contact-button:before {
+    position: absolute;
+    height: 100%;
+    left: 0;
+    top: 0;
+    line-height: 3;
+    font-size: 140%;
+    width: 60px;
+  }
+  
+/* Adjust input styles */
+.modal-content input, .modal-content textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.modal-content button {
+    padding: 10px 20px;
+    background-color: #580909;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background-color: rgb(106, 5, 5);
+    padding: 30px 40px;
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap; /* Allows elements to wrap in case of overflow */
+    margin-bottom: 20px; /* Add some space below the links */
+}
+
+.footer-links .footer-column, .newsletter, .footer-column a {
+    flex: 1; /* Ensure equal width for all columns */
+    color: #ffffff;
+    margin: 0 auto;
+}
+
+.footer-links .footer-column:last-child {
+    margin-right: 0; /* No margin on the last column */
+    margin: 0 auto;
+}
+
+.newsletter {
+    text-align: left;
+}
+
+.newsletter form {
+    display: flex;
+    flex-wrap: wrap; /* Allows form elements to wrap */
+    align-items: center;
+}
+
+.newsletter input {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    flex: 1; /* Makes input grow to fill the remaining space */
+    min-width: 200px; /* Ensures the input has a minimum width */
+    box-sizing: border-box; /* Ensures padding and border are included in the element’s total width */
+}
+
+.newsletter button {
+    padding: 10px;
+    background-color: white;
+    color: #0A1E49;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    flex-shrink: 0; /* Prevents button from shrinking */
+    margin-top: 0px; /* Adds some space above the button */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .newsletter form {
+        flex-direction: column; /* Stack form elements vertically on smaller screens */
+    }
+
+    .newsletter input {
+        margin-right: 0;
+        margin-bottom: 10px; /* Adds space below the input on small screens */
+        width: 100%; /* Makes input full-width */
+    }
+
+    .newsletter button {
+        width: 100%; /* Makes button full-width */
+        margin-top: 0; /* Remove top margin to align better with the input */
+    }
+}
+
+@media (max-width: 480px) {
+    .newsletter {
+        text-align: center; /* Center-aligns the newsletter section on very small screens */
+        padding: 0 20px; /* Adds padding to avoid elements touching the edges */
+    }
+
+    .newsletter input, .newsletter button {
+        margin-right: 0;
+        margin-bottom: 10px; /* Adds space below both elements */
+        width: 100%; /* Ensures full-width for both input and button */
+        box-sizing: border-box; /* Ensures padding and border are included in the element’s total width */
+    }
+}
+
+.copyright {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 40px;
+    margin-bottom: 0;
+}

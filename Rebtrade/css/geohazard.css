@@ -1,0 +1,312 @@
+/* General Body Styles */
+body {
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f2f2f2;
+   
+}
+/* Geohazard Section */
+.geohazard {
+    padding: 50px 20px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    background-color: white; /* White background color */
+    color: black; /* Black text color */
+    background-position: 0 0, 4px 4px;
+    background-size: 8px 8px;
+    margin-bottom: 0%;
+}
+/* Section Header Styles */
+.geohazard .section-header {
+    text-align: center; /* Center the header text */
+    margin-bottom: 20px; /* Space below the header */
+    color: #ffffff; /* White text color for the header */
+    padding: 20px; /* Padding around the header text */
+    border-radius: 8px; /* Optional: Rounded corners for the header background */
+}
+
+/* Section Header Icon and Title */
+.geohazard .section-header h2 {
+    font-size: 2em; /* Size of the header text */
+    display: inline-block; /* Ensures the text stays in a single line */
+    margin: 0; /* Removes default margin */
+    vertical-align: middle; /* Aligns icon and text vertically */
+    color: white;
+}
+
+.geohazard .section-header i {
+    margin-right: 10px; /* Space between the icon and text */
+}
+
+/* Specialty Section Styles */
+.geohazard .content {
+    display: grid; /* Use grid layout for better alignment */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive columns */
+    gap: 20px; /* Space between cards */
+    padding: 20px;
+}
+.geohazard .card h3 {
+    font-size: 1.8em; /* Adjusts the size of the headings */
+    margin-bottom: 20px; /* Adds space below each heading */
+    color: #ffffff; /* Set to a dark color to ensure visibility */
+    text-align: center; /* Centers the text inside the card */
+    text-transform: uppercase; /* Converts the text to uppercase */
+    opacity: 1; /* Ensures the text is fully visible */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition for reveal */
+    transform: translateX(0); /* Resets position for visibility */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/* Keyframe Animation for Scrolling Reveal */
+@keyframes slideInUp {
+    0% {
+        --card-translate-y: 20px; /* Start slightly below */
+        opacity: 0; /* Start invisible */
+    }
+    100% {
+        --card-translate-y: 0; /* Slide up to the final position */
+        opacity: 1; /* Fully visible */
+    }
+}
+
+/* Apply Animation to the Card */
+.geohazard .card.reveal {
+    animation: slideInUp 2s ease forwards; /* Trigger animation */
+}
+/* General Card Styles */
+.geohazard .card {
+    background-color: #6e0909; /* White background for card */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px; /* Inner padding */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    text-align: center; /* Center text alignment */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+    cursor: pointer; /* Pointer cursor on hover */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items horizontally */
+}
+
+/* Card Hover Effect */
+.geohazard .card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Deeper shadow on hover */
+}
+
+/* Card Icon Styles */
+.geohazard .card-icon {
+    background-color: rgba(255, 87, 34, 0.1); /* Light background color for icon */
+    border-radius: 50%; /* Circle shape */
+    padding: 15px; /* Space inside the circle */
+    margin-bottom: 1px; /* Space below the icon */
+    display: inline-block; /* Inline element to keep the icon centered */
+}
+
+.geohazard .card-icon i {
+    color: #ffffff; /* Icon color */
+    font-size: 2em; /* Icon size */
+}
+
+/* Card Title and Text */
+.geohazard .card h3 {
+    font-size: 1.6em; /* Font size for titles */
+    margin: 15px 0; /* Space around the title */
+    font-weight: 600; /* Semi-bold text */
+}
+
+ .card p, .card ul {
+    font-size: 1.2em; /* Font size for paragraphs */
+    color: #ffffff; /* Darker text color */
+    line-height: 1.6em; /* Space between lines */
+    margin-bottom: 0; /* No margin below text */
+}
+
+/* List Styles */
+.geohazard .column ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.geohazard .column ul li::before {
+    content: "\f058"; /* FontAwesome check icon */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, Fontawesome;
+    color: #8d1414; /* Icon color */
+    margin-right: 10px;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .column ul li::before {
+        width: 15px; /* Adjust size for mobile view */
+        height: 15px; /* Adjust size for mobile view */
+    }
+}
+
+
+/* Image Gallery Styles (Common for Both Sections) */
+.image-gallery {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto; /* Center-aligns the gallery */
+    overflow: hidden;
+}
+
+.gallery-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gallery-wrapper {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+    width: 300%; /* Adjust based on the number of images and how many are shown at a time */
+}
+
+.gallery-item {
+    flex: 0 0 33.33%; /* Show 3 items at a time */
+    box-sizing: border-box;
+    padding: 10px;
+    position: relative;
+}
+.gallery-item {
+    flex: 0 0 calc(100% / 3); /* Default to show 3 items at a time on desktop */
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+@media (max-width: 1024px) {
+    .gallery-item {
+        flex: 0 0 calc(100% / 2); /* Show 2 items at a time on tablet */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-item {
+        flex: 0 0 100%; /* Show 1 item at a time on mobile */
+    }
+}
+
+.geohazard .gallery-item img {
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out;
+    border-style:double;
+    border-width: 7px;
+    border-color: rgb(103, 8, 8);
+}
+
+/* Ensure Font Awesome is included in your HTML head for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+.gallery-details {
+    text-align: center;
+    margin-top: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333; /* Default text color */
+    padding: 5px;
+    border-radius: 5px;
+    transition: color 0.3s ease;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0; /* Hidden by default */
+    visibility: hidden;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+.gallery-item:hover .gallery-details {
+    color: #fff; /* Change text color on hover */
+    background-color: rgba(255, 0, 0, 0.7); /* Change background color on hover */
+    opacity: 1; /* Show the details */
+    visibility: visible;
+    width: 80%;
+}
+
+.download-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #fff;
+    color: #0A1E49;
+    border: 2px solid #0A1E49;
+    border-radius: 50%;
+    font-size: 1.2em; /* Adjust icon size */
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: #0A1E49;
+    color: #fff;
+}
+
+/* Button Styles */
+button.geohazard-gallery-prev,
+button.geohazard-gallery-next {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button.geohazard-gallery-prev {
+    left: 5px; /* Adjust for visibility */
+}
+
+button.geohazard-gallery-next {
+    right: 5px; /* Adjust for visibility */
+}
+
+button.geohazard-gallery-prev:hover,
+button.geohazard-gallery-next:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Responsive Styles for Geohazard Section */
+@media (max-width: 768px) {
+    button.geohazard-gallery-prev,
+    button.geohazard-gallery-next {
+        width: 24px;
+        height: 24px;
+        top: 50%;
+        padding: 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-header h2 {
+        font-size: 1.8em; /* Smaller font size on very small screens */
+    }
+
+    .column h3 {
+        font-size: 1.5em; /* Adjust font size */
+    }
+
+    .column p,
+    .column ul {
+        font-size: 1em; /* Adjust font size */
+    }
+
+    .column ul li::before {
+        font-size: 1em; /* Adjust icon size */
+    }
+}
+

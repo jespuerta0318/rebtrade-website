@@ -1,0 +1,129 @@
+.core-values {
+    background-color: #f4f4f4;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* .core-values h2 {
+    font-size: 3em;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+    position: relative;
+} */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+    gap: 20px;
+    justify-items: center;
+}
+
+.value-item {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 280px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.value-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.icon-circle {
+    background-color: #950202;
+    border-radius: 50%;
+    padding: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.icon-circle img {
+    width: 50px;
+    height: 50px;
+}
+
+.value-item h3 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.value-item p {
+    font-size: 1.1em;
+    color: #1f1f1f;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .values-grid {
+        grid-template-columns: 1fr; /* 1 card per row on very small screens */
+    }
+}
+
+.values-header p {
+    font-size: 1rem;
+    color: #080808;
+    margin-bottom: 40px;
+    max-width: 950px;
+    margin-left: 25%;
+    text-align: start ;
+}
+.values-header h2 {
+    font-weight: 700;
+    color: #02020a;
+    font-size: 45px;
+    margin: 0 0 15px;
+    border-left: 4.7px solid #6d0507;
+    padding-left: 10px;
+    text-align: start;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 800px; 
+}
+
+/* Responsive text sizing */
+@media (max-width: 1200px) {
+    .values-header h2 {
+        font-size: 40px;
+        max-width: 600px; /* Adjust max width for smaller screens */
+    }
+}
+
+@media (max-width: 992px) {
+    .values-header h2 {
+        font-size: 35px;
+        max-width: 90%; /* Reduce width for smaller tablets */
+        margin-left: 0;
+        text-align: center; /* Center the text for better readability on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .values-header h2 {
+        font-size: 30px;
+        max-width: 100%;
+        padding-left: 10px;
+        border-left: 3px solid #6d0507; /* Make the left border smaller for mobile */
+    }
+}
+
+@media (max-width: 576px) {
+    .values-header h2 {
+        font-size: 26px;
+        max-width: 100%;
+        padding-left: 8px;
+    }
+}

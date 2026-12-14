@@ -1,0 +1,137 @@
+.slanted-cards-container {
+  display: flex;
+  justify-content: space-between; /* Adjusted spacing */
+  margin: 50px auto; /* Auto to center the container */
+  width: 90%; /* Set the width of the entire container */
+  flex-wrap: wrap; /* Allow cards to wrap to the next line */
+}
+
+.slanted-card {
+  width: 28%; /* Default width for larger screens */
+  max-width: 500px; /* Set a maximum width for the cards */
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 15px;
+  transform: skew(-5deg);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px; /* Add some margin at the bottom for spacing */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .slanted-card {
+    width: 45%; /* Adjust width for tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .slanted-card {
+    width: 100%; /* Full width for mobile */
+    max-width: none; /* Remove max-width for mobile */
+  }
+}
+
+/* Other styles remain unchanged... */
+
+  
+  .slanted-card:hover {
+    transform: skew(-2deg);
+  }
+  
+  /* Image wrapper to apply skew to the container but not the image */
+  .image-wrapper {
+    overflow: hidden;
+    transform: skew(2deg); /* Skew the wrapper */
+    margin-bottom: 15px;
+  }
+  
+  .image-wrapper img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transform: skew(-4deg); /* Counter-skew the image to make it appear normal */
+  }
+  
+  .slanted-card h2 {
+    transform: skew(10deg);
+    font-size: 24px;
+    color: #333;
+    margin-top: 15px;
+  }
+  
+  .slanted-card p {
+    transform: skew(10deg);
+    font-size: 16px;
+    color: #666;
+  }
+  
+  .slanted-card .btn {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background-color: #580B0B; /* Strong construction blue */
+    border-radius: 50%; /* Circular button */
+    transform: skew(10deg);
+    margin-top: 15px;
+    position: relative;
+    text-align: center;
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle 3D effect */
+  }
+  
+  .slanted-card .btn::before {
+    content: ''; /* Empty content to create the arrow */
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 15px solid white; /* Arrow color */
+    transform: translate(-50%, -50%) skew(-10deg); /* Center and counter-skew */
+  }
+  
+  .slanted-card .btn:hover {
+    background-color: #b30000; /* Darker blue on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+  }
+  
+  .slanted-card .btn:hover {
+    background-color: #b30000; /* Change the background color on hover */
+  }
+  
+  .section-titles {
+    text-align: center; /* Align text to the left, like in your example */
+    margin-top: 5%;
+    margin-bottom: 10px;
+  }
+  
+  .section-titles h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000; /* Black text color for the title */
+    position: relative;
+    display: inline-block;
+    padding-left: 20px; /* Space to the left for the vertical line */
+  }
+  
+  .section-titles h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background-color: #800000; /* Red vertical line */
+  }
+  
+  .section-titles p {
+    font-size: 16px;
+    color: #333; /* Grayish color for the subtitle */
+    margin-top: 10px;
+  }
+  

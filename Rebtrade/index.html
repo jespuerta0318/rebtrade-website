@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebtrade International Corp.</title>
+    <link href="img/reb-logo.png" rel="icon">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/specialty.css">
+    <link rel="stylesheet" href="css/geohazard.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/about2.css">
+    <link rel="stylesheet" href="css/team.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/history.css">
+    <link rel="stylesheet" href="css/values.css">
+    <link rel="stylesheet" href="css/iso.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="img/reb-logo.png" class="logo" alt="img"></a>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i> <!-- Hamburger icon -->
+            </div>
+            <ul id="nav-links">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="#specialty"><i class="fas fa-hard-hat"></i> Specialty Construction</a></li>
+                <li><a href="#geohazard"><i class="fas fa-exclamation-triangle"></i> Geohazard</a></li>
+                <li><a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a></li>
+                <li><a href="#news"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="slideshow">
+            <img src="img/REB.png" alt="Slide 1" class="active">
+            <img src="img/REB2.jpg" alt="Slide 2">
+            <img src="img/REB3.jpg" alt="Slide 3">
+        </div>
+
+        <div class="hero-content">
+            <img src="img/reb-logo.png" class="logo">
+            <div class="horizontal-text">
+                <p style="color: white; font-weight: bold;">Innovative.</p> 
+                <p style="color: white; font-weight: bold;">Excellent.</p> 
+                <p style="color: white; font-weight: bold;">Trustworthy.</p>
+            </div>
+            <p>Rebtrade is committed to developing and producing innovative products and services
+               that represent the integrity of our experience and excellent workmanship.  
+               Our quality management system shall be our foundation to continually improve our capabilities with the aim of excellence in compliance with applicable 
+               requirements in the construction industry.</p>
+            <a href="#about" class="btn">Know Us More</a>
+        </div>
+        
+            <div class="scroll-down">
+            <p style="color: white;">Scroll Down</p>
+            <div class="scroll-down-icon"></div>
+        </div>
+    </section>
+     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css" integrity="sha256-mmgLkCYLUQbXn0B1SRqzHar6dCnv9oZFPEC1g1cwlkk=" crossorigin="anonymous" />
+    <section class="about2" id="about">
+                <div class="about2-container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="section-header">
+                                <h2 class="section-title">Who Are We?</h2>
+                                <p class="section-subtitle">Get to know us more; feel free to view our website</p>
+                              </div>
+                                <div class="video-gallery-container">
+                                    <div class="video-gallery">
+                                      <div class="video-wrapper">
+                                        <iframe src="https://www.youtube.com/embed/WxMzpsmGMBs" frameborder="0" allowfullscreen></iframe>
+                                      </div>
+                                      <div class="video-wrapper">
+                                        <iframe src="https://www.youtube.com/embed/qTm-o7vyOes" frameborder="0" allowfullscreen></iframe>
+                                      </div>
+                                      <div class="video-wrapper">
+                                        <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID_3" frameborder="0" allowfullscreen></iframe>
+                                      </div>
+                                      <!-- Add more video wrappers as needed -->
+                                    </div>
+                                <!-- Navigation buttons -->
+                                <button class="prev" onclick="prevVideo()">&#10094;</button>
+                                <button class="next" onclick="nextVideo()">&#10095;</button>
+                                </div>                                
+                            <script src="js/video.js"></script>
+                            <script>
+                                document.addEventListener("DOMContentLoaded", function() {
+                                  const elements = document.querySelectorAll('.section-title h2, .resume-box h5, .resume-box p, .resume-box .icon i');
+                                  
+                                  function checkVisibility() {
+                                    elements.forEach((el, index) => {
+                                      const rect = el.getBoundingClientRect();
+                                      if (rect.top < window.innerHeight && rect.bottom >= 0) {
+                                        el.classList.add('visible');  // Add 'visible' class when in view
+                                      }
+                                    });
+                                  }
+                              
+                                  // Check visibility on scroll
+                                  window.addEventListener('scroll', checkVisibility);
+                                  // Initial check in case elements are already in view on load
+                                  checkVisibility();
+                                });
+                              </script>
+                              
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6 m-15px-tb">
+                            <div class="resume-box">
+                                <ul>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fas fa-bullseye"></i>
+                                        </div>
+                                        <span class="time">Mission</span>
+                                        <h5>Our Mission</h5>
+                                        <p style="color: black;">Our mission is to be able to give our customer quality innovative product thru constant improvement that will satisfy their needs.</p>
+                                    </li>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fas fa-eye"></i>
+                                        </div>
+                                        <span class="time">Vision</span>
+                                        <h5>Our Vision</h5>
+                                        <p style="color: black;">For Rebtrade International Corporation to be known as a company that has innovative products and as a company the customers can rely on in terms of quality products.</p>
+                                    </li>
+                                    <li>
+                                   
+                                        <!-- <div class="icon">
+                                            <i class="fa-solid fa-hand-holding-heart"></i>
+                                        </div>
+                                        <span class="time">Core Values</span>
+                                        <h5>Our Core Values</h5>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Honesty and Integrity</p>
+                                        <p style="color: black; "> A core business practice to act in a transparent, trustworthy manner that earns the respect of colleagues and customers. Acting with a strong commitment to integrity and honesty.</p>
+                                        <br>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Teamwork</p>
+                                        <p style="color: black; "> A combined action of a group can create something greater than when done as individuals. We achieve more when we colaborate together.</p>
+                                        <br>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Excellence</p>
+                                        <p style="color: black; "> Always finding the need to do more, safer and better.</p>
+                                        <br>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Fairness and Compassion</p>
+                                        <p style="color: black; "> To treat everyone with common decency we all deserve and expect. To be kind and caring to everyone we encounter.</p>
+                                        <br>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Exceeding Customer Expectations</p>
+                                        <p style="color: black; "> Our goal is to satisfy our customers with technology and superior quality, value and service.</p>
+                                        <br>
+                                        <p style="color: rgb(88, 11, 11); font-weight: bold; font-size: 15px;">Accountability</p>
+                                        <p style="color: black; "> Each of us is responsible for our words, our actions and results.</p>
+                                    </li>
+                                </ul> -->
+                            </div>
+                        </div>
+                        <div class="col-lg-6 m-15px-tb">
+                            <div class="resume-box">
+                                <ul>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <span class="time">Quality Policy</span>
+                                        <h5>Our Quality Policy</h5>
+                                        <p style="color: black;">REBTRADE INTERNATIONAL CORPORATION, is a speciality construction service company committed to provide excellent 
+                                            products and services that guarantees acievement of Customer Satisfaction.</p>
+                                            <br>
+                                            <!-- <p style="color: black;">We shall strive to continually improve our Quality Management System with the following commitments:</p>
+                                            <br> -->
+                                            <!-- <p style="color: black;"><span style="font-size: 25px; font-weight: bold; color: rgb(88, 11, 11);">R</span>esponsibly develop and produce innovative products and
+                                            services that represents our experience and workmanship;</p>
+                                            <br>
+                                            <p style="color: black;"><span style="font-size: 25px; font-weight: bold; color: rgb(88, 11, 11);">I</span>mprove our capability by enhancing our people's competence,
+                                            upgrading our resources, and continuously strive for process efficiency.</p>
+                                            <br>
+                                            <p style="color: black;"><span style="font-size: 25px; font-weight: bold; color: rgb(88, 11, 11);">C</span>omply with all appplicable requirements in the construction industry;</p> -->
+                                    </li>
+                                    <li>
+
+                                        <div class="icon">
+                                            <i class="fa-solid fa-question"></i>
+                                        </div>
+                                        <span class="time">What We Do?</span>
+                                        <h5>What We Do?</h5>
+                                        <p style="color: black;">REBTRADE is committed to developing and producing innovative products and services that represent the integrity of our experience and excellent workmanship.</p>
+                                    </li>
+                                    <li>
+
+                                        <!-- <div class="icon">
+                                            <i class="fas fa-building"></i>
+                                        </div>
+                                        <span class="time">Company History</span>
+                                        <h5>Our Company History</h5>
+                                        <p style="color: black;">REBTRADE INTERNATIONAL CORPORATION started its formal operations in 1980 as a trading company for specialty construction chemicals. 
+                                            In 1984, REBTRADE entered a manufacturing licensing agreement with an established Swiss manufacturing conglomerate.
+                                    The thrust; to provide quality products meeting international standards using majority of its components from locally available sources.</p>
+                                    <br>
+                                    <p style="color: black;">At present, REBTRADE INTERNATIONAL CORPORATION has more than fifty specialty construction products such as Waterproofing, Waterstops, Fireproofing, 
+                    Flooring Compounds and Treatments, Adhesives, Non-shrink Grouts, Epoxies, Caulks and Sealants, Concrete Admixtures,  Firestops, Carbon Fiber etc.</p>
+                    <br>
+                                    <p style="color: black;">We are constantly evolving, as more innovative products are being developed and introduced to the market to cater to all our clients in the construction industry. 
+                                        REBTRADE INTERNATIONAL CORPORATION is now one of the leading manufacturing and trading companies in the country to date.</p>
+                                    </li>
+                                </ul> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="company-history" id="about">
+                <div class="section-header">
+                    <h2 class="section-title">History</h2>
+                    <p class="section-subtitle">Get to know us more; feel free to view our website</p>
+                  </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 1</h3>
+                            <p>REBTRADE INTERNATIONAL CORPORATION started its formal operations in 1980 as a trading company for specialty construction chemicals.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 2</h3>
+                            <p>In 1984, REBTRADE entered a manufacturing licensing agreement with an established Swiss manufacturing conglomerate.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 3</h3>
+                            <p>The thrust; to provide quality products meeting international standards using majority of its components from locally available sources.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 4</h3>
+                            <p>At present, REBTRADE INTERNATIONAL CORPORATION has more than fifty specialty construction products such as Waterproofing, Waterstops, Fireproofing, 
+                                Flooring Compounds and Treatments, Adhesives, Non-shrink Grouts, Epoxies, Caulks and Sealants, Concrete Admixtures,  Firestops, Carbon Fiber etc.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 5</h3>
+                            <p>We are constantly evolving, as more innovative products are being developed and introduced to the market to cater to all our clients in the construction industry. 
+                REBTRADE INTERNATIONAL CORPORATION is now one of the leading manufacturing and trading companies in the country to date. </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-card">
+                            <h3>Title 6</h3>
+                            <p>History content for the sixth card...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            
+            <section class="core-values" id="about">
+                <div class="section-header">
+                    <h2 class="section-title">What We Value</h2>
+                    <p class="section-subtitle">We are driven by a set of core values that shape our approach to every project. 
+                        These values inspire us to consistently deliver excellence, foster innovation, and build strong relationships based on trust and respect.</p>
+                  </div>
+               
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/collaboration.png" alt="Integrity Icon">
+                        </div>
+                        <h3>Integrity</h3>
+                        <p>We uphold the highest standards of honesty and ethical practices in all our operations.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/operational-excellence.png" alt="Excellence Icon">
+                        </div>
+                        <h3>Excellence</h3>
+                        <p>Our commitment to excellence drives us to exceed expectations with every project.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/partners.png" alt="Teamwork Icon">
+                        </div>
+                        <h3>Teamwork</h3>
+                        <p>We value collaboration and ensure synergy in achieving our goals.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/idea.png" alt="Innovation Icon">
+                        </div>
+                        <h3>Innovation</h3>
+                        <p>We foster a culture of creativity and continuous improvement.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/meeting.png" alt="Innovation Icon">
+                        </div>
+                        <h3>Accountability</h3>
+                        <p>Each of us is responsible for our words, our actions and results.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="icon-circle">
+                            <img src="img/fair.png" alt="Innovation Icon">
+                        </div>
+                        <h3>Fairness</h3>
+                        <p>To treat everyone with common decency we all deserve and expect. To be kind and caring to everyone we encounter.</p>
+                    </div>
+                </div>
+            </section>
+            
+
+            <section id="about" class="section bg-gray-100">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Our Team</h2>
+                        <p class="section-subtitle">Meet our dedicated, hardworking and smartworking team.</p>
+                      </div>
+                    
+                    <!-- Filter Buttons -->
+                    <div class="text-center mb-5">
+                        <button class="btn btn-primary filter-btn" data-filter="founders">Managers</button>
+                        <!-- <button class="btn btn-primary filter-btn" data-filter="managers">Managers</button> -->
+                        <button class="btn btn-primary filter-btn" data-filter="engineers">Engineers</button>
+                        <button class="btn btn-primary filter-btn" data-filter="accountancy">Accounting</button>
+                        <button class="btn btn-primary filter-btn" data-filter="hr">Human Resource</button>
+                        <button class="btn btn-primary filter-btn" data-filter="it">IT Associates</button>
+                    </div>
+            
+                    <!-- Team Members -->
+                    <div class="row team-members-container justify-content-center">
+                        <!-- Example Team Member: Founders -->
+                        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="founders">
+                            <div class="card-container d-flex justify-content-between">
+                                <!-- Card 1 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M1</small>
+                                    </div>
+                                </div>
+                                <!-- Card 2 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M2</small>
+                                    </div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M3</small>
+                                    </div>
+                                </div>
+                                 <!-- Card 4 -->
+                                 <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M4</small>
+                                    </div>
+                                </div>
+                                 <!-- Card 5 -->
+                                 <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M5</small>
+                                    </div>
+                                </div>
+                                  <!-- Card 5 -->
+                                  <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar1.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">M6</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="managers">
+                            <div class="card-container d-flex justify-content-between">
+                                <!-- Card 1 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                                <!-- Card 2 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                                <!-- Card 3 -->
+                                <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                                 <!-- Card 4 -->
+                                 <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                                 <!-- Card 5 -->
+                                 <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                                  <!-- Card 5 -->
+                                  <div class="card text-center">
+                                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar2.png" alt="John Doe">
+                                    <div class="card-body">
+                                        <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                        <small style="color: black;">Manager</small>
+                                    </div>
+                                </div>
+                            </div>
+                       </div>
+                         
+                       <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="engineers">
+                        <div class="card-container d-flex justify-content-between">
+                            <!-- Card 1 -->
+                            <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                    <small style="color: black;">Engineer 1</small>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                    <small style="color: black;">Engineer 2</small>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                    <small style="color: black;">Engineer 3</small>
+                                </div>
+                            </div>
+                             <!-- Card 4 -->
+                             <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                    <small style="color: black;">Engineer 4</small>
+                                </div>
+                            </div>
+                             <!-- Card 5 -->
+                             <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                    <small style="color: black;">Engineer 5</small>
+                                </div>
+                            </div>
+                              <!-- Card 5 -->
+                              <div class="card text-center">
+                                <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar4.png" alt="John Doe">
+                                <div class="card-body">
+                                    <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                    <small style="color: black;">Engineer 6</small>
+                                </div>
+                            </div>
+                        </div>
+                   </div>
+
+                   <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="accountancy">
+                    <div class="card-container d-flex justify-content-between">
+                        <!-- Card 1 -->
+                        <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">John Doe</h6>
+                                <small style="color: black;">Accountant 1</small>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                <small style="color: black;">Accountant 2</small>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                <small style="color: black;">Accountant 3</small>
+                            </div>
+                        </div>
+                         <!-- Card 4 -->
+                         <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                <small style="color: black;">Accountant 4</small>
+                            </div>
+                        </div>
+                         <!-- Card 5 -->
+                         <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                <small style="color: black;">Accountant 5</small>
+                            </div>
+                        </div>
+                          <!-- Card 5 -->
+                          <div class="card text-center">
+                            <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                            <div class="card-body">
+                                <h6 class="fw-700" style="color: black;">Jenny Doe</h6>
+                                <small style="color: black;">Accountant 6</small>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+
+               
+               <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="hr">
+                <div class="card-container d-flex justify-content-between">
+                    <!-- Card 1 -->
+                    <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar6.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 1</small>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar6.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 2</small>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar6.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 3</small>
+                        </div>
+                    </div>
+                     <!-- Card 4 -->
+                     <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 4</small>
+                        </div>
+                    </div>
+                     <!-- Card 5 -->
+                     <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 5</small>
+                        </div>
+                    </div>
+                      <!-- Card 5 -->
+                      <div class="card text-center">
+                        <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                        <div class="card-body">
+                            <h6 class="fw-700" style="color: black;">Nickname</h6>
+                            <small style="color: black;">HR 6</small>
+                        </div>
+                    </div>
+                </div>
+           </div>
+
+           <div class="col-lg-3 col-md-4 col-sm-6 mb-4 team-member active" data-category="it">
+            <div class="card-container d-flex justify-content-between">
+                <!-- Card 1 -->
+                <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 1</small>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 2</small>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar3.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 3</small>
+                    </div>
+                </div>
+                 <!-- Card 4 -->
+                 <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar5.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 4</small>
+                    </div>
+                </div>
+                 <!-- Card 5 -->
+                 <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar5.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 5</small>
+                    </div>
+                </div>
+                  <!-- Card 5 -->
+                  <div class="card text-center">
+                    <img class="rounded-circle border border-5 border-white shadow" src="https://bootdey.com/img/Content/avatar/avatar5.png" alt="John Doe">
+                    <div class="card-body">
+                        <h6 class="fw-700" style="color: black;">Nickname</h6>
+                        <small style="color: black;">IT 6</small>
+                    </div>
+                </div>
+            </div>
+       </div>
+            </section>
+            
+            <section class="about2" id="about">
+                <div class="gallery-container">
+                    <div class="gallery" id="gallery1">
+                        <h2 style="color: black;"><i class="fa fa-handshake" style="color: rgb(106, 5, 5);"></i> Our Affiliates</h2>
+                        <div class="slides">
+                            <img src="img/ram.png" alt="Slide 1" class="slide">
+                            <img src="img/piedra.jpg" alt="Slide 2" class="slide">
+                        </div>
+                        <div class="dots">
+                            <span class="dot" onclick="currentSlide(1, 'gallery1')"></span>
+                            <span class="dot" onclick="currentSlide(2, 'gallery1')"></span>
+                        </div>
+                    </div>
+    
+                    
+                    <div class="gallery" id="gallery2">
+                        <h2 style="color: black;"><i class="fa fa-handshake" style="color: rgb(106, 5, 5);"></i> Our Partners</h2>
+                        <div class="slides">
+                            <img src="img/geo.png" alt="Slide 1" class="slide">
+                            <img src="img/asa.png" alt="Slide 2" class="slide">
+                            <img src="img/tak.png" alt="Slide 3" class="slide">
+                        </div>
+                        <div class="dots">
+                            <span class="dot" onclick="currentSlide(1, 'gallery2')"></span>
+                            <span class="dot" onclick="currentSlide(2, 'gallery2')"></span>
+                            <span class="dot" onclick="currentSlide(3, 'gallery2')"></span>
+                        </div>
+                    </div>
+            </section>
+            
+    <!-- <section id="about">
+        <div class="about">
+            <div class="who">
+                <h1>Who We Are?</h1>
+            </div>
+            <div class="arrow-down-line"></div> 
+    
+            <div class="row">
+                <div class="we">
+                    <video src="img/REBTRADE AVP.mp4" alt="img" controls>
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                
+                <div class="history">
+                    <h1> <i class="fa fa-building" style="color: rgb(106, 5, 5);"></i> Our Company</h1>
+                    <p>REBTRADE INTERNATIONAL CORPORATION started its formal operations in 1980 as a trading company for specialty construction chemicals. 
+                        In 1984, REBTRADE entered a manufacturing licensing agreement with an established Swiss manufacturing conglomerate.
+                The thrust; to provide quality products meeting international standards using majority of its components from locally available sources. </p>
+
+                <p>At present, REBTRADE INTERNATIONAL CORPORATION has more than fifty specialty construction products such as Waterproofing, Waterstops, Fireproofing, 
+                    Flooring Compounds and Treatments, Adhesives, Non-shrink Grouts, Epoxies, Caulks and Sealants, Concrete Admixtures,  Firestops, Carbon Fiber etc.  </p>
+
+            <p>We are constantly evolving, as more innovative products are being developed and introduced to the market to cater to all our clients in the construction industry. 
+                REBTRADE INTERNATIONAL CORPORATION is now one of the leading manufacturing and trading companies in the country to date. </p>
+                </div>
+    
+                <div class="mission">
+                    <h1><i class="fa fa-bullseye" style="color: rgb(106, 5, 5); " ></i> Our Mission</h1>
+                    <p>Rebtrade International Corporation is a specialty construction company whose mission is to provide
+                    innovative construction-related products while finding continuous solutions to service the growing needs of the industry.</p>
+                    <h1><i class="fa fa-eye" style="color: rgb(106, 5, 5);"></i> Our Vision</h1>
+                    <p>Our vision is to be the leading provider of specialty construction products, recognized for innovation and excellence...</p>
+                    <h1><i class="fa fa-question-circle" style="color: rgb(106, 5, 5);"></i> What We Do</h1>
+                    <p>Rebtrade is committed to developing and producing innovative products and services
+                        that represent the integrity of our experience and excellent workmanship.  
+                        Our quality management system shall be our foundation to continually improve our capabilities with the aim of excellence in compliance with applicable 
+                        requirements in the construction industry.</p>
+                </div>
+   
+            </div>
+            <div class="arrow-down-line"></div> 
+            
+            <div class="gallery-container">
+             
+                <div class="gallery" id="gallery1">
+                    <h2 style="color: black;"><i class="fa fa-handshake" style="color: rgb(106, 5, 5);"></i> Our Affiliates</h2>
+                    <div class="slides">
+                        <img src="img/ram.png" alt="Slide 1" class="slide">
+                        <img src="img/piedra.jpg" alt="Slide 2" class="slide">
+                    </div>
+                    <div class="dots">
+                        <span class="dot" onclick="currentSlide(1, 'gallery1')"></span>
+                        <span class="dot" onclick="currentSlide(2, 'gallery1')"></span>
+                    </div>
+                </div>
+
+                
+                <div class="gallery" id="gallery2">
+                    <h2 style="color: black;"><i class="fa fa-handshake" style="color: rgb(106, 5, 5);"></i> Our Partners</h2>
+                    <div class="slides">
+                        <img src="img/geo.png" alt="Slide 1" class="slide">
+                        <img src="img/asa.png" alt="Slide 2" class="slide">
+                        <img src="img/tak.png" alt="Slide 3" class="slide">
+                    </div>
+                    <div class="dots">
+                        <span class="dot" onclick="currentSlide(1, 'gallery2')"></span>
+                        <span class="dot" onclick="currentSlide(2, 'gallery2')"></span>
+                        <span class="dot" onclick="currentSlide(3, 'gallery2')"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    
+   
+    <!-- <section id="specialty" class="specialty">
+        <div class="section-header">
+            <h2><i class="fas fa-hard-hat" style="color: rgb(255, 255, 255);"></i> Specialty Construction</h2>
+        </div>
+        <div class="content">
+            
+            <div class="column card">
+                <div class="card-icon">
+                    <i class="fas fa-tools"></i> 
+                </div>
+                <h3>Our Expertise</h3>
+                <p style="color:#333;">At REBTRADE, we specialize in providing advanced construction solutions tailored to meet the unique demands of our clients. Our team of experts ensures top-notch quality and innovation in every project, utilizing the latest technologies and materials.</p>
+            </div>
+        
+            <div class="column card">
+                <div class="card-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <h3>Services Offered</h3>
+                <ul>
+                    <li style="color:#333;">Waterproofing</li>
+                    <li style="color:#333;">Waterstops</li>
+                    <li style="color:#333;">Fireproofing</li>
+                    <li style="color:#333;">Epoxies and Adhesives</li>
+                    <li style="color:#333;">Concrete Admixture</li>
+                    <li style="color:#333;">Non-shrink Grouts</li>
+                    <li style="color:#333;">Flooring Compound</li>
+                </ul>
+            </div>
+    
+            <div class="column card">
+                <div class="card-icon">
+                    <i class="fas fa-star"></i> 
+                </div>
+                <h3>Why Choose Us?</h3>
+                <p style="color:#333;">We are committed to delivering high-quality construction services that meet international standards. Our focus is on providing reliable and durable solutions that stand the test of time, ensuring customer satisfaction and safety.</p>
+            </div>
+        </div>
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const cards = document.querySelectorAll(".card");
+            
+                function revealOnScroll() {
+                    for (let i = 0; i < cards.length; i++) {
+                        const windowHeight = window.innerHeight;
+                        const elementTop = cards[i].getBoundingClientRect().top;
+                        const elementVisible = 100; 
+            
+                        if (elementTop < windowHeight - elementVisible) {
+                            cards[i].classList.add("reveal");
+                        } else {
+                            cards[i].classList.remove("reveal");
+                        }
+                    }
+                }
+            
+                window.addEventListener("scroll", revealOnScroll);
+                revealOnScroll(); 
+            });
+            </script>
+            
+<div class="image-gallery">
+    <div class="gallery-container">
+        <button class="gallery-prev">&#10094;</button> 
+        <div class="gallery-wrapper">
+            <div class="gallery-item">
+                <img src="img/special1.jpg" alt="Project 1">
+                <div class="gallery-details">
+                    <div>Concrete Admixture</div>
+                    <a href="files/Waterstops.zip" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/special2.jpg" alt="Project 2">
+                <div class="gallery-details">
+                    <div>Fireproofing</div>
+                    <a href="path/to/your/file2.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/special3.jpeg" alt="Project 3">
+                <div class="gallery-details">
+                    <div>Waterproofing</div>
+                    <a href="path/to/your/file3.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/special3.jpeg" alt="Project 3">
+                <div class="gallery-details">
+                    <div>Waterproofing</div>
+                    <a href="path/to/your/file4.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <button class="gallery-next">&#10095;</button> 
+    </div>
+</div>
+
+    </section> -->
+    
+    
+    <!-- <section id="geohazard" class="geohazard">
+        <div class="section-header">
+            <h2 style="color: rgb(61, 3, 3);"><i class="fas fa-mountain" style="color: rgb(61, 3, 3);"></i> Geohazard Services</h2>
+        </div>
+        <div class="content">
+            
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-tools"></i> 
+                </div>
+                <h3>Our Expertise</h3>
+                <p>At REBTRADE, we specialize in providing advanced geohazard solutions tailored to meet the unique demands of our clients. Our team of experts ensures top-notch quality and innovation in every project, utilizing the latest technologies and materials.</p>
+            </div>
+        
+         
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-cogs"></i> 
+                </div>
+                <h3>Services Offered</h3>
+                <ul>
+                    <li>Tecco Slope Protection</li>
+                    <li>Rockfall Barrier</li>
+                    <li>Debris Flow Banner</li>
+                    <li>Ground Stabilization Technology</li>
+                    <li>Geoweb Cellular Confinement</li>
+                    <li>Fabriform</li>
+                    <li>Takino Filter</li>
+                </ul>
+            </div>
+        
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-star"></i> 
+                </div>
+                <h3>Why Choose Us?</h3>
+                <p>We are committed to delivering high-quality geohazard services that meet international standards. Our focus is on providing reliable and durable solutions that stand the test of time, ensuring customer satisfaction and safety.</p>
+            </div>
+        </div>
+    
+
+<div class="image-gallery">
+    <div class="gallery-container">
+        <button class="geohazard-gallery-prev">&#10094;</button> 
+
+        <div class="gallery-wrapper">
+            <div class="gallery-item">
+                <img src="img/geo1.jpeg" alt="Geohazard 1">
+                <div class="gallery-details">
+                    <div>Geohazard Project 1</div>
+                    <a href="path/to/your/file1.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/geo2.jpeg" alt="Geohazard 2">
+                <div class="gallery-details">
+                    <div>Geohazard Project 2</div>
+                    <a href="path/to/your/file2.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/geo3.jpeg" alt="Geohazard 3">
+                <div class="gallery-details">
+                    <div>Geohazard Project 3</div>
+                    <a href="path/to/your/file3.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/geo4.jpg" alt="Geohazard 4">
+                <div class="gallery-details">
+                    <div>Geohazard Project 4</div>
+                    <a href="path/to/your/file4.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/geo4.jpg" alt="Geohazard 5">
+                <div class="gallery-details">
+                    <div>Geohazard Project 5</div>
+                    <a href="path/to/your/file5.pdf" download class="download-button">
+                        <i class="fa fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <button class="geohazard-gallery-next">&#10095;</button>
+    </div>
+</div>
+    </section> -->
+    
+    <section class="testimonials-section" id="about">
+        <div class="section-header">
+            <h2 class="section-title">Testimonials</h2>
+            <p class="section-subtitle">We are a leading construction company delivering high-quality and reliable services in every project.</p>
+          </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <img src="img/john-doe.jpg" alt="Client Photo">
+                <p>"The team at this construction company was professional and met all our expectations. The project was delivered on time and within budget!"</p>
+                <h3>John Doe</h3>
+                <p>CEO - BuildTech</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="img/girl.jpg" alt="Client Photo">
+                <p>"Great experience working with this company. Their attention to detail and commitment to quality are exceptional."</p>
+                <h3>Jane Smith</h3>
+                <p>Project Manager - Urban Developers</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="img/michael.webp" alt="Client Photo">
+                <p>"We had a challenging project, but they handled everything smoothly. Truly the best construction firm we've worked with."</p>
+                <h3>Michael Johnson</h3>
+                <p>Director - Home Builders Inc.</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="img/sarah.png" alt="Client Photo">
+                <p>"Outstanding work! The team is knowledgeable and delivered beyond expectations. I highly recommend their services."</p>
+                <h3>Sarah Lee</h3>
+                <p>Owner - Green Homes</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="img/ey.png" alt="Client Photo">
+                <p>"Choosing Rebtrade for our construction needs was the best decision we made. Their team was highly professional, and the quality of work exceeded our expectations."</p>
+                <h3>Alex Martinez</h3>
+                <p>Operations Manager at BuildPro Inc.</p>
+            </div>
+            <div class="testimonial-card">
+                <img src="img/woman.jpg" alt="Client Photo">
+                <p>"Working with Rebtrade was an absolute pleasure. From planning to execution, their team demonstrated exceptional attention to detail and commitment to excellence."</p>
+                <h3>Mariah Lopez</h3>
+                <p>CEO of GreenLand Developments</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-header">
+        <h2 class="section-title">Our Works</h2>
+        <p class="section-subtitle">Explore our wide range of successful projects across different sectors.</p>
+      </div>
+    <div class="slanted-cards-container" id="specialty-construction">
+        <div class="slanted-card">
+          <div class="image-wrapper">
+            <img src="img/REB.png" alt="Specialty Construction Image">
+          </div>
+          <h2>Specialty Construction</h2>
+          <p>We specialize in delivering innovative construction solutions for complex projects.</p>
+          <a href="specialty-construction.html" class="btn"></a>
+        </div>
+        <div class="slanted-card">
+          <div class="image-wrapper">
+            <img src="img/REB2.jpg" alt="Geohazard Image">
+          </div>
+          <h2>Geohazard</h2>
+          <p>Ensuring safety and stability in challenging terrains with advanced geohazard solutions.</p>
+          <a href="geohazard.html" class="btn"></a>
+        </div>
+        <div class="slanted-card">
+          <div class="image-wrapper">
+            <img src="img/REB3.jpg" alt="Projects Image">
+          </div>
+          <h2>Projects</h2>
+          <p>Explore our portfolio of successful projects across various industries.</p>
+          <a href="projects.html" class="btn"></a>
+        </div>
+      </div>
+      
+      <section class="iso-certification">
+        <div class="iso-banner">
+          <div class="iso-slideshow-container">
+            <div class="iso-slideshow">
+              <img src="css/Media.jpeg" alt="ISO Certification 1" class="iso-slide">
+              <img src="css/Media (1).jpeg" alt="ISO Certification 2" class="iso-slide">
+              <img src="css/Media (2).jpeg" alt="ISO Certification 3" class="iso-slide">
+            </div>
+          </div>
+          <div class="iso-overlay">
+            <h2 class="iso-title">ISO Certification Achieved</h2>
+            <p class="iso-description">We are proud to announce our ISO certification, reinforcing our commitment to quality and customer satisfaction.</p>
+          </div>
+        </div>
+        <div class="iso-details">
+          <div class="iso-badge">
+            <img src="img/iso2.png" alt="ISO Certified">
+          </div>
+          <p class="iso-info">Our ISO certification proves our unwavering dedication to maintaining the highest standards across all aspects of our operations.</p>
+        </div>
+
+        <script>
+            let slideIndex = 0;
+
+function showSlides() {
+  let slides = document.querySelectorAll('.iso-slide');
+  slides.forEach(slide => slide.style.display = "none");
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+  slides[slideIndex - 1].style.display = "block";
+  setTimeout(showSlides, 3000); // Change slide every 3 seconds
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+  showSlides();
+});
+
+        </script>
+      </section>      
+      
+
+<section id="news">
+    <div class="news-container" id="news">
+        <div class="section-header">
+            <h2 class="section-title">News Updates</h2>
+            <p class="section-subtitle">Stay informed about our latest projects and industry news.</p>
+          </div>
+        <div class="news-grid">
+            <div class="news-item news-1">
+                <img src="img/News1.jpg" alt="Construction Update 1">
+                <h2>New Sustainable Building Project Announced</h2>
+                <p class="date">Today, <span id="time"></span></p>
+                <p class="summary">We're excited to announce our new project focused on sustainability and green building practices.</p>
+                <button class="read-more" data-target="#modal1">Read More</button>
+            </div>
+            <div class="news-item news-2">
+                <img src="img/News2.jpg" alt="Construction Update 2">
+                <h2>Safety Milestone Achieved on Site</h2>
+                <p class="date">Today, <span id="time"></span></p>
+                <p class="summary">Our team has achieved a significant safety milestone with zero accidents this quarter.</p>
+                <button class="read-more" data-target="#modal2">Read More</button>
+            </div>
+            <div class="news-item news-3">
+                <img src="img/News1.jpg" alt="Construction Update 3">
+                <h2>Innovative Technologies in Construction</h2>
+                <p class="date">Today, <span id="time"></span></p>
+                <p class="summary">Explore the latest technologies shaping the future of construction.</p>
+                <button class="read-more" data-target="#modal3">Read More</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modals -->
+    <div class="modal" id="modal1">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="img/Construction1.jpg" alt="Construction Update 1">
+            <h2>Details for Construction Update 1</h2>
+            <p>We're committed to pushing the boundaries of sustainable construction. Stay tuned for more updates!</p>
+        </div>
+    </div>
+    
+    <div class="modal" id="modal2">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="img/Construction2.jpg" alt="Construction Update 2">
+            <h2>Details for Construction Update 2</h2>
+            <p>Our team's commitment to safety has resulted in a remarkable achievement!</p>
+        </div>
+    </div>
+    
+    <div class="modal" id="modal3">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="img/Construction3.jpg" alt="Construction Update 3">
+            <h2>Details for Construction Update 3</h2>
+            <p>Discover how new technologies are transforming the construction landscape.</p>
+        </div>
+    </div>
+    
+    </section>
+    <section class="footer" id="contact">
+        <div class="footer-top">
+            <h2 class="footer-title">Select the button to connect with us.</h2>
+            <div class="contact-container">
+                <button class="contact-button" onclick="openModal()">Connect To Us</button>
+            </div>
+        </div>
+ 
+<!-- Modal -->
+<div id="contactModal" class="modal" >
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 style="color: rgb(72, 3, 3); text-align: center;">Contact Us</h2>
+        <div class="modal-body">
+            <!-- Contact Form Section -->
+            <div class="contact-form-section">
+                <h3 style="color: rgb(72, 3, 3);">Get in Touch</h3>
+                <form action="#" method="post">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                    <input type="number" name="number" placeholder="Phone Number" required>
+                    <input type="text" name="address" placeholder="Address" required>
+                    <textarea style="height: 50%;" name="message" placeholder="Message" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+            <!-- Contact Info Section -->
+            <div class="contact-info-section">
+                <h3>Contacts</h3>
+                <div class="info-item">
+                    <h3 style="font-size: 20px;"><i class="fas fa-envelope"></i> Email</h3>
+                    <p><a href="mailto:hello@yourcompany.com">info@rebtrade.com</a></p>
+                    <p><a href="mailto:hello@yourcompany.com">hr@rebtrade.com</a></p>
+                </div>
+                <div class="info-item">
+                    <h3 style="font-size: 20px;"><i class="fas fa-building"></i> Office</h3>
+                    <p>Unit 314 AIC Burgundy Empire Tower
+                        ADB Avenue cor. Sapphire St.,
+                        Ortigas Center, Pasig City,
+                        Metro Manila Philippines</p>
+                </div>
+                <div class="info-item">
+                    <h3 style="font-size: 20px;"><i class="fas fa-phone"></i> Phone</h3>
+                    <p><a href="tel:+12553526258">8584.6070</a></p>
+                    <p><a href="tel:+12553526258">8584.6081</a></p>
+                    <p><a href="tel:+12553526258">8570.1092</a></p>
+                    <p><a href="tel:+12553526258">8570.1045</a></p>
+                    <p><a href="tel:+12553526258">8570.1025</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>DIVI</h3>
+                    <ul>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Investing</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Resources</a></li>
+                        <li><a href="#">Retirement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>COMPANY</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter">
+                    <h3>Subscribe to our newsletter</h3>
+                    <form action="#" method="post">
+                        <input type="email" name="newsletter-email" placeholder="Email" required>
+                        <button type="submit">Free quote</button>
+                    </form>
+                </div>
+            </div>
+            <p class="copyright" style="color: white;">Copyright © 2024 Rebtrade International Corporation</p>
+        </div>
+    </section>
+    
+<script>
+    // script.js
+
+ let slide = 0;
+ const slides = document.querySelectorAll('.slideshow img', '.iso-slideshow img');
+ const totalSlides = slides.length;
+ 
+ function showSlides() {
+     slides.forEach((slide) => {
+         slide.style.opacity = '0';
+         slide.classList.remove('active');
+     });
+ 
+     slideIndex++;
+     if (slideIndex > totalSlides) {
+         slideIndex = 1;
+     }
+ 
+     slides[slideIndex - 1].style.opacity = '1';
+     slides[slideIndex - 1].classList.add('active');
+ }
+ 
+ setInterval(showSlides, 4000); // Change image every 5 seconds
+ 
+</script>
+
+    <script src="js/scroll.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/hover.js"></script>
+    <script src="js/toggle.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/specialty.js"></script>
+    <script src="js/geohazard.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/team.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/iso.js"></script>
+</body>
+</html>

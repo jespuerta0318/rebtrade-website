@@ -1,0 +1,310 @@
+/* Reset some default browser styling */
+body, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Basic styling */
+body {
+    font-family:system-ui, 'Segoe UI','Open Sans', 'Helvetica Neue', sans-serif;
+    color: #fff;
+    background-color: #ffffff;
+}
+
+header {
+    background-color: #ffffff; /* White background */
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.5); /* Optional: adds a subtle shadow */
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    position: relative;
+}
+
+nav .logo {
+    width: 100px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #1e1d1d; /* Default text color */
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; /* Space between icon and text */
+    position: relative; /* For the active line */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+nav ul li a i {
+    font-size: 1rem; /* Adjust icon size */
+}
+
+nav ul li a:hover {
+    color: #880303; /* Red color on hover */
+}
+
+nav ul li a:hover i {
+    color: #880303; /* Red icon color on hover */
+}
+
+nav ul li a.active {
+    color: #880303; /* Red color for the active link */
+}
+
+nav ul li a.active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #880303; /* Red line for the active link */
+    transition: width 0.3s ease;
+}
+
+
+/* Base Styles */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 24px; /* Adjust size if needed */
+    color: #1e1d1d; /* Icon color */
+}
+
+/* Mobile Menu Styles */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    #nav-links {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 60px; /* Adjust based on header height */
+        right: 0;
+        background-color: #ffffff;
+        width: 100%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        padding: 1rem 0;
+    }
+
+    #nav-links.active {
+        display: flex;
+    }
+
+    #nav-links li {
+        text-align: center;
+        padding: 1rem 0;
+    }
+
+    #nav-links li a {
+        padding: 0;
+    }
+}
+
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.slideshow img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+    filter: brightness(50%);
+    position: absolute;
+}
+
+.slideshow img.active {
+    opacity: 1;
+}
+
+.hero-content {
+    max-width:600px; /* Set a max width for the content */
+    margin: 0; /* Remove centering margins */
+    padding: 2rem;
+    background-color: transparent; /* Make the background transparent */
+    text-align: left; /* Align text to the left */
+    position: absolute; /* Position the content absolutely */
+    top: 50%; /* Position it in the middle of the viewport height */
+    left: 3%; /* Distance from the left edge */
+    transform: translateY(-50%); /* Vertically center the content */
+    color: white; /* Ensure text is visible over the background */
+}
+
+.hero-content img {
+    width: 300px; /* Set image size */
+    display: inline-block;
+    animation: smallBounce 1.5s ease infinite;
+}
+@keyframes smallBounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    color: white; /* White text for contrast */
+}
+
+.hero-content .btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #880606; /* Adjust button background color */
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 2px;
+}
+
+.hero-content .btn:hover {
+    background-color: #d64e4e; /* Darken button color on hover */
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    animation: bounce 2s infinite;
+}
+
+.scroll-down p {
+    font-size: 15px;
+    margin-bottom: 10px; /* Space between text and mouse icon */
+}
+
+.scroll-down-icon {
+    width: 24px;
+    height: 40px;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    position: relative;
+    margin: 0 auto;
+    margin-top: 5px;
+}
+
+.scroll-down-icon::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 2px;
+    animation: scroll 1.5s infinite;
+}
+
+@keyframes scroll {
+    0% {
+        top: 8px;
+        opacity: 1;
+    }
+    100% {
+        top: 20px;
+        opacity: 0;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-10px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-5px);
+    }
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+

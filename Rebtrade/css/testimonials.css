@@ -1,0 +1,135 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+}
+
+.testimonials-section {
+    padding: 50px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.testimonials-header h2 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.testimonials-header p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 40px;
+    margin-right: 7%;
+}
+.testimonials-header h2 {
+    font-weight: 700;
+    color: #02020a;
+    font-size: 45px;
+    margin: 0 0 15px;
+    border-left: 5px solid #6d0507;
+    padding-left: 15px;
+    text-align: start;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 800px; /* Set a max width to control the width on large screens */
+}
+
+/* Responsive text sizing */
+@media (max-width: 1200px) {
+    .testimonials-header h2 {
+        font-size: 40px;
+        max-width: 600px; /* Adjust max width for smaller screens */
+    }
+}
+
+@media (max-width: 992px) {
+    .testimonials-header h2 {
+        font-size: 35px;
+        max-width: 90%; /* Reduce width for smaller tablets */
+        margin-left: 0;
+        text-align: center; /* Center the text for better readability on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-header h2 {
+        font-size: 30px;
+        max-width: 100%;
+        padding-left: 10px;
+        border-left: 3px solid #6d0507; /* Make the left border smaller for mobile */
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonials-header h2 {
+        font-size: 26px;
+        max-width: 100%;
+        padding-left: 8px;
+    }
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.testimonial-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: scale(1.05);
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.testimonial-card h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.testimonial-card p:last-of-type {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* History Section Title Styles */
+.testimonials-section-title {
+    margin-top: 50px;   /* Top margin for spacing */
+    margin-bottom: 50px; /* Bottom margin for spacing */
+    padding-bottom: 45px; /* Padding at the bottom */
+    margin-left: 10%; /* Default left margin */
+}
+
+/* Title specifics */
+.testimonials-section-title h2 {
+    font-weight: 700;
+    color: #02020a;
+    font-size: 45px; /* Default font size */
+    margin: 0 0 15px;
+    border-left: 5px solid #6d0507;
+    padding-left: 1px;
+}
+
+.testimonials-section-title p {
+    margin: 0;
+    font-size: 18px; /* Default font size */
+    color: black;
+}

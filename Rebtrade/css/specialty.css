@@ -1,0 +1,301 @@
+/* General Body Styles */
+body {
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Specialty Construction Section */
+.specialty {
+    color: white;
+    padding: 50px 20px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    background-color: rgb(106, 5, 5);
+    /* background-image: repeating-linear-gradient(45deg, #000000 25%, transparent 25%, transparent 75%, #000000 75%, #000000), 
+     repeating-linear-gradient(45deg, #000000 25%, #ab0808 25%, #ab0808 75%, #000000 75%, #000000); */
+    background-position: 0 0, 4px 4px;
+    background-size: 8px 8px;
+}
+
+/* Section Header Styles */
+.section-header {
+    text-align: center; /* Center the header text */
+    margin-bottom: 20px; /* Space below the header */
+    color: #ffffff; /* White text color for the header */
+    padding: 20px; /* Padding around the header text */
+    border-radius: 8px; /* Optional: Rounded corners for the header background */
+}
+
+/* Section Header Icon and Title */
+.section-header h2 {
+    font-size: 2em; /* Size of the header text */
+    display: inline-block; /* Ensures the text stays in a single line */
+    margin: 0; /* Removes default margin */
+    vertical-align: middle; /* Aligns icon and text vertically */
+}
+
+.section-header i {
+    margin-right: 10px; /* Space between the icon and text */
+}
+
+/* Specialty Section Styles */
+.specialty .content {
+    display: grid; /* Use grid layout for better alignment */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive columns */
+    gap: 20px; /* Space between cards */
+    padding: 20px;
+}
+.card h3 {
+    font-size: 1.8em; /* Adjusts the size of the headings */
+    margin-bottom: 20px; /* Adds space below each heading */
+    color: #333; /* Set to a dark color to ensure visibility */
+    text-align: center; /* Centers the text inside the card */
+    text-transform: uppercase; /* Converts the text to uppercase */
+    opacity: 1; /* Ensures the text is fully visible */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition for reveal */
+    transform: translateX(0); /* Resets position for visibility */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/* Keyframe Animation for Scrolling Reveal */
+@keyframes slideInUp {
+    0% {
+        --card-translate-y: 20px; /* Start slightly below */
+        opacity: 0; /* Start invisible */
+    }
+    100% {
+        --card-translate-y: 0; /* Slide up to the final position */
+        opacity: 1; /* Fully visible */
+    }
+}
+
+/* Apply Animation to the Card */
+.card.reveal {
+    animation: slideInUp 2s ease forwards; /* Trigger animation */
+}
+/* General Card Styles */
+.card {
+    background-color: #fff; /* White background for card */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px; /* Inner padding */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    text-align: center; /* Center text alignment */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+    cursor: pointer; /* Pointer cursor on hover */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items horizontally */
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Deeper shadow on hover */
+}
+
+/* Card Icon Styles */
+.card-icon {
+    background-color: rgba(255, 87, 34, 0.1); /* Light background color for icon */
+    border-radius: 50%; /* Circle shape */
+    padding: 15px; /* Space inside the circle */
+    margin-bottom: 1px; /* Space below the icon */
+    display: inline-block; /* Inline element to keep the icon centered */
+}
+
+.card-icon i {
+    color: #8d1414; /* Icon color */
+    font-size: 2em; /* Icon size */
+}
+
+/* Card Title and Text */
+.card h3 {
+    font-size: 1.6em; /* Font size for titles */
+    margin: 15px 0; /* Space around the title */
+    font-weight: 600; /* Semi-bold text */
+}
+
+  .column-card p, .column-card ul {
+    font-size: 1.2em; /* Font size for paragraphs */
+    color: #333; /* Darker text color */
+    line-height: 1.6em; /* Space between lines */
+    margin-bottom: 0; /* No margin below text */
+}
+
+/* List Styles */
+.column ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.column ul li::before {
+    content: "\f058"; /* FontAwesome check icon */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, Fontawesome;
+    color: #8d1414; /* Icon color */
+    margin-right: 10px;
+}
+
+
+.image-gallery {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    
+}
+
+.gallery-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.gallery-wrapper {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+    width: 300%; /* Adjust based on the number of images and how many are shown at a time */
+}
+
+.gallery-item {
+    flex: 0 0 33.33%; /* Show 3 items at a time */
+    box-sizing: border-box;
+    padding: 10px;
+    position: relative;
+}
+.gallery-item {
+    flex: 0 0 calc(100% / 3); /* Default to show 3 items at a time on desktop */
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+@media (max-width: 1024px) {
+    .gallery-item {
+        flex: 0 0 calc(100% / 2); /* Show 2 items at a time on tablet */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-item {
+        flex: 0 0 100%; /* Show 1 item at a time on mobile */
+    }
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out;
+    border-style:double;
+    border-width: 5px;
+    border-color: rgb(241, 238, 238);
+}
+
+/* Ensure Font Awesome is included in your HTML head for icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
+
+.gallery-details {
+    text-align: center;
+    margin-top: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333; /* Default text color */
+    background-color: rgba(255, 255, 255, 0.8); /* Default background */
+    padding: 5px;
+    border-radius: 5px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0; /* Hidden by default */
+    visibility: hidden;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+.gallery-item:hover .gallery-details {
+    color: #fff; /* Change text color on hover */
+    background-color: rgba(255, 0, 0, 0.7); /* Change background color on hover */
+    opacity: 1; /* Show the details */
+    visibility: visible;
+    width: 80%;
+}
+
+
+.download-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #ffc908;
+    color: #0A1E49;
+    border: 2px solid #f8faff;
+    border-radius: 50%;
+    font-size: 1.2em; /* Adjust icon size */
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: #0A1E49;
+    color: #fff;
+}
+
+button.gallery-prev,
+button.gallery-next {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    border-radius: 50%;
+}
+
+button.gallery-prev {
+    left: 0;
+}
+
+button.gallery-next {
+    right: 0;
+}
+
+button.gallery-prev:hover,
+button.gallery-next:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .column {
+        max-width: 100%; /* Full width on small screens */
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-header h2 {
+        font-size: 1.8em; /* Smaller font size on very small screens */
+    }
+
+    .column h3 {
+        font-size: 1.5em; /* Adjust font size */
+    }
+
+    .column p, .column ul {
+        font-size: 1em; /* Adjust font size */
+    }
+
+    .column ul li::before {
+        font-size: 1em; /* Adjust icon size */
+    }
+}

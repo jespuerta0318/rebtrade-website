@@ -1,0 +1,302 @@
+.about2 .body{margin-top:20px;}
+.about2 {
+    padding: 80px 0;
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+.gray-bg {
+    background-color: #f5f5f5;
+}
+/* .section-title h2 {
+    font-weight: 700;
+    color: #02020a;
+    font-size: 45px;
+    margin: 0 0 15px;
+    border-left: 5px solid #6d0507;
+    padding-left: 15px;
+}
+.section-title {
+    padding-bottom: 45px;
+}
+.about2 .section-title p {
+    margin: 0;
+    font-size: 18px;
+    color: black;
+} */
+@keyframes CSSscrollRevealSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+/* Resume Box
+---------------------*/
+/* .resume-box {
+  background: #bf4a4a;
+  box-shadow: 0 0 1.25rem rgba(31, 45, 61, 0.08);
+  border-radius: 10px;
+} */
+.resume-box ul {
+  margin: 0;
+  padding: 30px 20px;
+  list-style: none;
+}
+.resume-box li {
+  position: relative;
+  padding: 0 20px 0 60px;
+  margin: 0 0 30px;
+}
+.resume-box li:last-child {
+  margin-bottom: 0;
+}
+.resume-box li:after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 20px;
+  border-left: 1px dashed #6d0507;
+  bottom: 0;
+}
+.resume-box .icon {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  color: #ab1012;
+  line-height: 40px;
+  background: #ffffff;
+  text-align: center;
+  z-index: 1;
+  border: 1px dashed;
+  border-radius: 50%;
+}
+.resume-box .time {
+  background: #ab1012;
+  color: #ffffff;
+  font-size: 10px;
+  padding: 2px 10px;
+  display: inline-block;
+  margin-bottom: 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.resume-box h5 {
+  font-weight: 700;
+  color: #030419;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.resume-box p {
+  margin: 0;
+}
+
+.resume-box li:after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    border-left: 1px dashed #fc5356;
+    bottom: 0;
+}
+
+/* Button styling */
+.btn-popup {
+  background-color: #580B0B;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.btn-popup:hover {
+  background-color: #761616;
+}
+
+/* Modal styling */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Modal Content Styling */
+.modal-content {
+  margin: 5% auto;                      /* Center the modal on the screen */
+  padding: 20px;
+  width: 80%;                           /* Wider modal for larger videos */
+  max-width: 900px;                     /* Set a max width for larger screens */
+  background-color: #f9f9f9;           
+  border-radius: 10px;                  /* Rounded corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);  /* Add subtle shadow for depth */
+  position: relative;
+  text-align: center;
+}
+
+/* Video Styling */
+.modal-content video {
+  width: 100%;                          /* Make video full width of modal */
+  height: auto;                         /* Keep aspect ratio */
+  border-radius: 8px;                   /* Rounded corners for the video */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Add shadow around video */
+  border: 2px solid maroon;             /* Add maroon border */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 90%;                         
+  }
+
+  .modal-content video {
+    width: 100%;                        
+    height: auto;                       
+  }
+}
+
+/* Additional Styling for Background of Modal */
+.modal-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(145deg, rgba(128, 0, 0, 0.8), rgba(255, 255, 255, 0.2)); /* Gradient background */
+  z-index: -1;
+  border-radius: 10px;
+  opacity: 0.8;
+}
+
+/* Responsive Modal Adjustments */
+@media (max-width: 480px) {
+  .modal-content {
+    width: 95%;     
+  }
+}
+
+/* Button Styling */
+.video-button {
+  background-color: maroon;   /* Button background color */
+  color: white;               /* Text color */
+  border: 2px solid maroon;    /* Button border */
+  padding: 12px 24px;         /* Button padding */
+  font-size: 16px;            /* Font size */
+  font-weight: bold;          /* Bold text */
+  border-radius: 8px;         /* Rounded corners */
+  cursor: pointer;            /* Pointer cursor on hover */
+  transition: transform 0.3s ease, background-color 0.3s ease; /* Smooth transition */
+  margin-top: 1.5%;
+  margin-right: 5px;
+}
+
+/* Hover effect: Button color change and scale up animation */
+.video-button:hover {
+  background-color: #800000;  /* Darker shade of maroon on hover */
+  transform: scale(1.1);      /* Slightly enlarge the button */
+}
+
+/* Focus effect for accessibility */
+.video-button:focus {
+  outline: none;               /* Remove the default focus outline */
+  box-shadow: 0 0 10px rgba(128, 0, 0, 0.7); /* Add a subtle glow */
+}
+
+/* Modal Close Button (Optional Styling) */
+.close {
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover, .close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Default state: elements are hidden and slightly moved to the right */
+.section-title h2, 
+.resume-box h5, 
+.resume-box p, 
+.resume-box .icon i {
+  opacity: 0;                /* Initially invisible */
+  transform: translateX(30px); /* Shift to the right */
+  transition: opacity 0.6s ease, transform 0.6s ease; /* Transition effects */
+}
+
+/* When the class 'visible' is added, elements become visible */
+.section-title h2.visible, 
+.resume-box h5.visible, 
+.resume-box p.visible, 
+.resume-box .icon i.visible {
+  opacity: 1;                /* Fully visible */
+  transform: translateX(0);  /* Return to original position */
+}
+
+/* For elements moving from the left */
+.resume-box h5.visible,
+.resume-box p.visible {
+  transform: translateX(-30px); /* Shift to the left */
+}
+
+.video-gallery-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  margin-top: 4%;
+}
+
+
+.video-gallery {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.video-wrapper {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+iframe {
+  width: 100%;
+  height: 450px;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+

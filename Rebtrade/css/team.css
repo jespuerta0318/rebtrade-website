@@ -1,0 +1,254 @@
+.team-members-container {
+    display: flex;
+    flex-wrap: wrap;              /* Allows members to wrap onto the next line */
+    justify-content: center;      /* Center the team members horizontally */
+    gap: 20px;                    /* Adds spacing between the members */
+}
+
+/* Initially hide all members, only show filtered ones */
+.team-member {
+    display: none;                /* Hidden by default */
+}
+
+.team-member.active {
+    display: block;               /* Shown when active (based on filter) */
+    flex: 1 1 calc(25% - 20px);  /* 4 members per row on large screens */
+}
+
+/* Card styles */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);       /* Adds a hover zoom effect */
+}
+
+/* Avatar image styling */
+img.rounded-circle {
+    width: 120px;
+    height: 120px;
+}
+
+/* Card container inside each team-member (flex) */
+.card-container {
+    display: flex;
+    justify-content: center;       /* Centers cards within each team member */
+    gap: 20px;                    /* Adds spacing between cards */
+}
+
+/* Card flex behavior */
+.card {
+    flex: 1;                       /* Cards grow equally */
+    min-width: 200px;              /* Prevent cards from shrinking too much */
+}
+
+/* Responsive adjustments */
+@media (max-width: 1199px) {
+    .team-member {
+        flex: 1 1 calc(33.333% - 20px); /* 3 members per row on medium-large screens */
+    }
+}
+
+@media (max-width: 991px) {
+    .team-member {
+        flex: 1 1 calc(50% - 20px); /* 2 members per row on medium screens */
+    }
+}
+
+@media (max-width: 767px) {
+    .team-member {
+        flex: 1 1 100%; /* 1 member per row on small screens */
+    }
+}
+
+/* Optional: Spacing for mobile (smaller padding) */
+@media (max-width: 576px) {
+    .card {
+        padding: 15px;
+    }
+}
+
+
+/* Responsive adjustments for mobile screens */
+@media (max-width: 767px) {
+    /* Stack cards vertically on small screens */
+    .card-container {
+        flex-direction: column;  /* Aligns cards vertically */
+        justify-content: center;
+    }
+
+    /* Adjust card size on smaller screens */
+    .card {
+        width: 100%;             /* Make each card take full width */
+        max-width: 100%;          /* Remove any max-width restrictions */
+    }
+}
+
+/* Centering the buttons */
+.text-center {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;            /* Allow buttons to wrap if necessary */
+    gap: 15px;                  /* Add some spacing between the buttons */
+}
+
+/* General button styling */
+.filter-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: maroon;  /* Bootstrap primary blue color */
+    border: none;
+    border-radius: 30px;        /* Rounded buttons */
+    transition: all 0.3s ease;  /* Smooth transition for hover effects */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    text-transform: uppercase;  /* Makes button text uppercase */
+    cursor: pointer;
+}
+
+/* Button hover effect */
+.filter-btn:hover {
+    background-color: goldenrod;  /* Darker blue on hover */
+    transform: translateY(-3px); /* Slight upward lift effect */
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2); /* Increase shadow on hover */
+}
+
+/* Active filter button */
+.filter-btn.active {
+    background-color: #28a745;  /* Green color for active state */
+}
+
+/* Focus effect for accessibility */
+.filter-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(201, 162, 6, 0.5); /* Blue glow outline */
+}
+
+/* Ensure background for the container is white */
+.container {
+    background-color: #ffffff; /* White background */
+    padding: 50px 0;           /* Add space above and below the content */
+}
+
+/* Title styling with margin adjustment */
+.team-section-title {
+    margin-top: 50px;   /* Top margin for spacing */
+    margin-bottom: 50px; /* Bottom margin for spacing */
+    padding-bottom: 45px; /* Padding at the bottom */
+    text-align: start;  /* Center the title */
+}
+
+/* Title specifics */
+.team-section-title h2 {
+    font-weight: 700;
+    color: #02020a;
+    font-size: 45px;
+    margin: 0 0 15px;
+    border-left: 5px solid #6d0507;
+    padding-left: 10px;
+}
+
+.team-section-title p {
+    margin: 0;
+    font-size: 18px;
+    color: black;
+}
+
+@keyframes CSSscrollRevealSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.team-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+  }
+
+  .branch-container {
+    margin-bottom: 20px;
+  }
+
+  #branch-name {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .role-section {
+    margin: 20px 0;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+  }
+
+  .role-title {
+    font-size: 1.5rem;
+    color: #555;
+    margin-bottom: 10px;
+  }
+
+  .role-members {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .team-member {
+    text-align: center;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .team-member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+
+  .team-member p {
+    margin: 0;
+    font-size: 1rem;
+    color: #333;
+  }
+
+  .navigation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .navigation-buttons button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .navigation-buttons button:hover {
+    background-color: #0056b3;
+  }
